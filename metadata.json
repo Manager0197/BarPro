@@ -1,0 +1,5 @@
+{
+  "name": "Bar Management Dashboard",
+  "description": "A comprehensive, responsive web application for managing bar operations, including sales, inventory, products, and user management. Features a desktop-friendly interface and a mobile-first design with bottom navigation for Android devices.",
+  "requestFramePermissions": []
+}
